@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Adithyan 👋
 
-<!--
-**adhixdev/adhixdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science with Artificial Intelligence student at Sheffield Hallam University.
 
-Here are some ideas to get you started:
+I build practical web applications with a focus on clean UI, backend systems, and solving real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- C#
+- .NET
+- PHP
+- HTML
+- CSS
+- JavaScript
+- SQLite
+- Python
+
+## Featured Projects
+- XLN Case Management System
+- Medical Report Summarizer
+- Student Budget Planner
+- Personal Portfolio Website
+
+## Links
+- Portfolio: https://adhixdev.github.io
+- LinkedIn: https://www.linkedin.com/in/adithyan-santhakumar-084314280/
+- Email: adithyankmr@gmail.com

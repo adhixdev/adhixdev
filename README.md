@@ -17,4 +17,3 @@ Recent Computer Science graduate (BSc Hons, 2:1) from Sheffield Hallam Universit
 - LinkedIn: https://www.linkedin.com/in/adithyan-santhakumar-084314280/
 - Email: adithyankmr@gmail.com
 
-Co-Authored-By: Claude Code <noreply@anthropic.com>

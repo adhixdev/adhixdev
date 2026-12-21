@@ -1,26 +1,20 @@
-# Hi, I'm Adithyan 👋
+# Adhi | Computer Science Graduate
 
-Computer Science with Artificial Intelligence student at Sheffield Hallam University.
+## About Me
+Recent Computer Science graduate (BSc Hons, 2:1) from Sheffield Hallam University. I am targeting opportunities in people-facing tech roles, operations, and business analysis. My strengths lie in analytical thinking, project coordination, and effective communication.
 
-I build practical web applications with a focus on clean UI, backend systems, and solving real problems.
+## Education
+- **BSc Hons Computer Science (2:1)**
+  Sheffield Hallam University
 
-## Tech Stack
-- C#
-- .NET
-- PHP
-- HTML
-- CSS
-- JavaScript
-- SQLite
-- Python
+## Professional Focus
+- People-facing tech roles and client interaction
+- Operations and process optimization
+- Business analysis and project coordination
+- Leveraging academic background in computer science for non-technical business contexts
 
-## Featured Projects
-- XLN Case Management System
-- Medical Report Summarizer
-- Student Budget Planner
-- Personal Portfolio Website
-
-## Links
-- Portfolio: https://adhixdev.github.io
+## Contact
 - LinkedIn: https://www.linkedin.com/in/adithyan-santhakumar-084314280/
 - Email: adithyankmr@gmail.com
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
